@@ -19,3 +19,6 @@ Different options for making the sketch react to music:
 * pure Java, but operates on files (using the Java Sound API)
 * returns the time location and sound energy of each beat it detects
 * perhaps this could be run each time before an mp3 from the user's library is being played back?
+
+## minim-android
+* see https://github.com/DASAR/Minim-Android
