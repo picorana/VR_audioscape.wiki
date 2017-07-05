@@ -1,2 +1,7 @@
 Different options for making the sketch react to music:
 
+## TarsosDSP
+* pure Java and without any other external dependencies
+* Jar and notes to run on Android
+* see https://github.com/JorenSix/TarsosDSP
+* see https://0110.be/posts/TarsosDSP_on_Android_-_Audio_Processing_in_Java_on_Android
