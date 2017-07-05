@@ -5,3 +5,6 @@ Different options for making the sketch react to music:
 * Jar and notes to run on Android
 * see https://github.com/JorenSix/TarsosDSP
 * see https://0110.be/posts/TarsosDSP_on_Android_-_Audio_Processing_in_Java_on_Android
+
+## Android's AudioRecord or MediaRecorder APIs
+* e.g. used by https://github.com/bewantbe/audio-analyzer-for-android
