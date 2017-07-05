@@ -8,6 +8,7 @@ Different options for making the sketch react to music:
 
 ## Android's AudioRecord or MediaRecorder APIs
 * e.g. used by https://github.com/bewantbe/audio-analyzer-for-android
+* another example: https://github.com/tyorikan/voice-recording-visualizer
 
 ## Android's Visualizer API
 * can either do FFT on the stereo mix or a particular MediaPlayer, or AudioTrack instance
