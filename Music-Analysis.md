@@ -14,3 +14,8 @@ Different options for making the sketch react to music:
 * can either do FFT on the stereo mix or a particular MediaPlayer, or AudioTrack instance
 * needs RECORD_AUDIO permission
 * see https://developer.android.com/reference/android/media/audiofx/Visualizer.html
+
+## lwbd (lightweight beat detector)
+* pure Java, but operates on files (using the Java Sound API)
+* returns the time location and sound energy of each beat it detects
+* perhaps this could be run each time before an mp3 from the user's library is being played back?
